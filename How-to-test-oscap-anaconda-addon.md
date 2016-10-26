@@ -1,18 +1,18 @@
-Anaconda has capability to load installer updates using "updates image". This image can loaded from different storages and use different formats. This page should show one working use case, not all possibilities.
+Anaconda has capability to load installer updates using _"updates image"_. This image can loaded from different storages and use different formats. This page should show one working use case, not all possibilities.
 
 (https://fedoraproject.org/wiki/Anaconda/Updates#How_to_Create_an_Anaconda_Updates_Image)
 
-## What you need to test your changes?
-1. Clone repository & use correct branch & change code
+## What do you need to test your changes? (Summary(
+1. Clone repository & use required branch & change code
 2. Build image
 3. Serve image using HTTP server
 4. Load system with update image
 
-## Clone repository & use correct branch
+## Clone repository & use required branch
 You probably want to use rhel7-branch. Currently we don't support Fedora (unsupported python3, ...)
 
 ## Build image
-We will create cpio archive `ASCII cpio archive (SVR4 with no CRC)` packed using gzip `gzip compressed data`.
+We will create cpio archive `ASCII cpio archive (SVR4 with no CRC)` packed using gzip (`gzip compressed data`).
 
 You can call this script in oscap-anaconda-addon repository. It will create `update.img` image.
 
@@ -34,18 +34,18 @@ rm -rf "$tmp_root"
 ```
 If you want to see what was packed, you can extract the image.
 ```
-mkdir /tmp/content;
+mkdir /tmp/content; cd /tmp/content
 gzip --decompress | cpio -id < REPO_PATH/update.img
 ```
 
 
 ### Serve image using HTTP server
-You don't need public HTTP server or setup apache.
+You don't need public HTTP server or setup Apache.
 You can use simple python HTTP server - it serves all files in you current directory.
 ```
 python -m SimpleHTTPServer
 ```
-*Setup your firewall rules correctly to make webserver port accessible.*
+**Setup your firewall rules correctly to make webserver port accessible from virtual machine.**
 
 ## Load system with update image
 If you want to load your changes to anaconda, you have to setup boot options correctly.
