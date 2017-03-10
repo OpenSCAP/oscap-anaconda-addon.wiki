@@ -2,7 +2,7 @@ Anaconda has capability to load installer updates using _"updates image"_. This 
 
 (https://fedoraproject.org/wiki/Anaconda/Updates#How_to_Create_an_Anaconda_Updates_Image)
 
-## What do you need to test your changes? (Summary(
+## What do you need to test your changes? (Summary)
 1. Clone repository & use required branch & change code
 2. Build image
 3. Serve image using HTTP server
