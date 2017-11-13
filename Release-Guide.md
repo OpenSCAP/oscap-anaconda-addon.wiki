@@ -1,0 +1,2 @@
+- make sure the version is set correctly - Makefile and oscap-anaconda-addon.spec
+- bump version for the next release
