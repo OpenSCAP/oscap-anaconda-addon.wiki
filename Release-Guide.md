@@ -1,6 +1,6 @@
-- make sure the version is set correctly - Makefile and oscap-anaconda-addon.spec
+- make sure the version is set correctly - `Makefile` and `oscap-anaconda-addon.spec`
 - run `make test`, fix errors
-- run ./create_update_image.sh and test the result - update.img, see the developer guide in ./docs on how to test OAA
+- run `./create_update_image.sh` and test the result - `update.img`, see the developer guide in `./docs` on how to test OAA
 - `make dist`
 - git tag; git push --tags
 - upload the resulting tarball to github release
