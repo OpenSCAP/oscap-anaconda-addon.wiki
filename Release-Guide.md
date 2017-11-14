@@ -5,3 +5,5 @@
 - git tag; git push --tags
 - upload the resulting tarball to github release
 - bump version for the next release
+
+![](http://1wkf705fg6e2aisrw22uhig6.wpengine.netdna-cdn.com/files/2013/09/UOiOtakn8ds-600x350.jpg)
