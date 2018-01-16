@@ -8,5 +8,6 @@
 1. close github milestone for the release, make sure a milestone for the next version is available
 1. upload the resulting tarball to github release
 1. bump version for the next release
+1. Build and release updated versions for Fedora
 
 ![](http://1wkf705fg6e2aisrw22uhig6.wpengine.netdna-cdn.com/files/2013/09/UOiOtakn8ds-600x350.jpg)
